@@ -1,0 +1,9 @@
+# The model was pickled with scikit-learn 1.2.2, so these versions must match.
+# scikit-learn 1.2.2 supports Python 3.8 - 3.11 (use Python 3.10 or 3.11).
+streamlit>=1.30
+scikit-learn==1.2.2
+numpy>=1.23,<2
+scipy>=1.9
+pandas>=1.5,<2.3
+joblib>=1.2
+nltk>=3.8
